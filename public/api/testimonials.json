@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Sophia Lee",
+    "feedback": "The session was life-changing! I got so much clarity about my career path.",
+    "imageUrl": "/images/client1.jpeg"
+  },
+  {
+    "name": "David Kim",
+    "feedback": "Accurate predictions and very professional. Highly recommended.",
+    "imageUrl": "/images/client2.jpeg"
+  },
+  {
+    "name": "Emma Watson",
+    "feedback": "I feel more confident about my future now. Amazing experience!",
+    "imageUrl": "/images/client3.jpeg"
+  },
+  {
+    "name": "John Carter",
+    "feedback": "Great insights and very detailed reading. Loved the experience!",
+    "imageUrl": "/images/client4.jpeg"
+  },
+   {
+    "name": "Sophia Lee",
+    "feedback": "The session was life-changing! I got so much clarity about my career path.",
+    "imageUrl": "/images/client5.jpeg"
+  },
+  {
+    "name": "David Kim",
+    "feedback": "Accurate predictions and very professional. Highly recommended.",
+    "imageUrl": "/images/client6.jpeg"
+  },
+  {
+    "name": "Emma Watson",
+    "feedback": "I feel more confident about my future now. Amazing experience!",
+    "imageUrl": "/images/client7.jpeg"
+  }
+]
